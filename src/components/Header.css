@@ -1,0 +1,68 @@
+/* Contenitore principale della navbar */
+.header__nav{
+    display: flex;
+    overflow: hidden;
+}
+
+/* Logo */
+.header__logo{
+    flex: 1;
+    display: flex;
+    position: relative;
+    padding: 20px;
+}
+
+/* Overlay colorato dietro il logo */
+.header__logo-overlay {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    background-color: var(--primary-color);
+    z-index: 1; /* sotto il testo */
+}
+
+/* Testo del logo */
+.header__logo h4 {
+    position: relative;
+    z-index: 2; /* sopra l'overlay */
+    color: white;
+    padding-left: 30px;
+    font-size: 50px;
+}
+
+/* Menu principale e menu mobile */
+.header__menu,
+.header__menu-mobile {
+    padding: 20px;
+    flex: 1.235;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 64px;
+    list-style: none;
+}
+
+/* Elementi del menu */
+.header__menu li {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    text-transform: uppercase;
+    font-family: var(--plus-jakarta-sans);
+    color: var(--secondary-color);
+    cursor: pointer;
+}
+
+/* Icone nel menu (es. search) */
+.header__menu li img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+/* Menu mobile (nascosto di default) */
+.header__menu-mobile {
+    display: none;
+    gap: 20px;
+    position: relative;
+}
